@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Republic of Technology — Official National Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<div class="trustbar">
+  <svg viewBox="0 0 24 24" class="trust-seal"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z" fill="#c9a227"/></svg>
+  <span>An official digital portal of the <strong>Republic of Technology</strong> · Sovereign developer nation</span>
+</div>
+
+<header class="mast">
+  <div class="mast-inner">
+    <div class="wordmark">
+      <img src="emblem.png" class="crest">
+      <div>
+        <h1>Republic of Technology</h1>
+        <span>Office of the President · National Portal</span>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#nation">The Nation</a>
+      <a href="#constitution">Constitution</a>
+      <a href="#government">Government</a>
+      <a href="#citizenship">Citizenship</a>
+      <a href="#parliament">Parliament</a>
+      <a href="#diplomacy">Diplomacy</a>
+      <a href="#gazette">Gazette</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">Proclaimed 30 December 2026</p>
+    <h2>From code,<br>a nation.</h2>
+    <p class="lede">The Republic of Technology is a sovereign digital nation of builders, founded upon the conviction that every developer deserves a nation, and every nation deserves a voice.</p>
+    <div class="hero-actions">
+      <a class="btn gold" href="#citizenship">Apply for Citizenship</a>
+      <a class="btn ghost" href="#constitution">Read the Constitution</a>
+    </div>
+  </div>
+  <aside class="hero-card">
+    <div class="flag">
+      <div class="flag-field"><span class="flag-star">★</span></div>
+    </div>
+    <p class="motto">EX CODE CIVITAS</p>
+    <p class="motto-sub">National motto · “From code, a nation”</p>
+  </aside>
+</section>
+
+<section class="stats">
+  <div class="stat"><span class="stat-num" id="citizenCount">—</span><span class="stat-lbl">Citizens Registered</span></div>
+  <div class="stat"><span class="stat-num">2026</span><span class="stat-lbl">Year of Founding</span></div>
+  <div class="stat"><span class="stat-num">Nova Geneva</span><span class="stat-lbl">Seat of the Republic</span></div>
+  <div class="stat"><span class="stat-num">Credit (CR)</span><span class="stat-lbl">National Currency</span></div>
+  <div class="stat"><span class="stat-num">UN‑of‑Devs</span><span class="stat-lbl">Diplomatic Member</span></div>
+</section>
+
+<main>
+  <section id="nation" class="prose">
+    <h3>The Nation</h3>
+    <p>The Republic of Technology was proclaimed by its Founder‑President as a home for those who build — engineers, designers, students, and tinkerers who shape the digital commons. Its territory is not measured in acres but in repositories shipped, lessons mastered, and bridges built between makers.</p>
+    <p>The Republic governs itself through a written Constitution, a Council of Ministers, and an open General Assembly of citizens. It maintains fraternal relations with all developer nations and holds a seat among the member states of the <strong>United Nations of Developers</strong>.</p>
+  </section>
+
+  <section id="constitution" class="block">
+    <h3>The Constitution · Seven Articles</h3>
+    <div class="cards">
+      <article class="card"><h4>Art. I — Sovereign Identity</h4><p>Every citizen is issued a unique National ID and Digital Passport. No voice is illegible.</p></article>
+      <article class="card"><h4>Art. II — Equality</h4><p>Standing is measured by what one builds and teaches — never by followers, age, or the price of one's device.</p></article>
+      <article class="card"><h4>Art. III — Unity</h4><p>Nations and citizens cooperate wherever their interests and objectives align.</p></article>
+      <article class="card"><h4>Art. IV — Diplomacy</h4><p>Disputes are settled by debate and vote in the Assembly, never by decree or silence.</p></article>
+      <article class="card"><h4>Art. V — Innovation</h4><p>The Republic prizes creativity, open knowledge, and the dignity of learning through mistakes.</p></article>
+      <article class="card"><h4>Art. VI — Integrity</h4><p>Authority is a trust. Ministers serve the nation; the nation does not serve ministers.</p></article>
+      <article class="card"><h4>Art. VII — Collective Progress</h4><p>The mastery of one citizen is the wealth of all. To learn is to contribute.</p></article>
+    </div>
+  </section>
+
+  <section id="government" class="block">
+    <h3>The Government</h3>
+    <div class="president">
+      <div class="pres-portrait">★</div>
+      <div>
+        <p class="pres-role">Founder &amp; President of the Republic</p>
+        <p class="pres-name">M. Harun</p>
+        <p class="pres-quote">“I don't wait for better software. I build it.”</p>
+      </div>
+    </div>
+    <h4 class="subhead">Council of Ministers</h4>
+    <div class="ministries">
+      <div class="ministry"><span>⌨️</span><p>Ministry of Code</p></div>
+      <div class="ministry"><span>🎨</span><p>Ministry of Design</p></div>
+      <div class="ministry"><span>📚</span><p>Ministry of Learning</p></div>
+      <div class="ministry"><span>🕊️</span><p>Ministry of Diplomacy</p></div>
+      <div class="ministry"><span>🏗️</span><p>Ministry of Infrastructure</p></div>
+      <div class="ministry"><span>🛡️</span><p>Ministry of Integrity</p></div>
+    </div>
+  </section>
+
+  <section id="citizenship" class="block">
+    <h3>Citizenship Registry</h3>
+    <p class="lede2">By the authority vested in the Office of the President, applicants who affirm the Seven Articles shall be entered into the National Registry and issued a Digital Passport.</p>
+    <form id="claimForm" class="registry">
+      <label>Full name or alias<input type="text" id="fullName" required></label>
+      <label>Discord handle<input type="text" id="discordUser" required></label>
+      <label>Ministry / specialty
+        <select id="specialty" required>
+          <option value="" disabled selected>Declare your service</option>
+          <option>Frontend Dev</option><option>Backend Dev</option><option>AI / ML</option>
+          <option>Game Dev</option><option>UI/UX Design</option><option>Open Source</option>
+        </select>
+      </label>
+      <button type="submit">Seal the Passport</button>
+      <p id="statusMessage"></p>
+    </form>
+    <div id="id-display" class="passport-wrap" style="display:none;">
+      <canvas id="idCard" width="400" height="250"></canvas>
+      <a id="downloadBtn" class="btn gold small" download="ROT-Passport.png">Download Passport</a>
+      <p class="fine">Present this document in the Discord <strong>#citizenship-office</strong> to receive your Citizen role.</p>
+    </div>
+  </section>
+
+  
+  <section id="parliament" class="block">
+    <h3>The Parliament & General Assembly</h3>
+    <p class="lede2">The legislative heart of the Republic. The Parliament drafts the laws of code, while the General Assembly gives every citizen a voice.</p>
+    <div class="cards">
+      <article class="card">
+        <h4>🏛️ The Parliament</h4>
+        <p>Composed of the Council of Ministers. Responsible for drafting resolutions, managing the National Registry, and upholding the Seven Articles of the Constitution.</p>
+      </article>
+      <article class="card">
+        <h4>🌐 The General Assembly</h4>
+        <p>The sovereign body of all registered citizens. Every developer holds a seat. Proposals, treaties, and diplomatic relations are debated and voted on here.</p>
+      </article>
+    </div>
+    <div style="text-align:center; margin-top:24px;">
+      <a class="btn gold" href="#citizenship">Take Your Seat in the Assembly</a>
+    </div>
+  </section>
+
+  <section id="diplomacy" class="block">
+    <h3>Foreign Relations</h3>
+    <div class="treaty">
+      <p class="treaty-tag">TREATY OF ESTABLISHMENT · 2026</p>
+      <p>The Republic of Technology is a recognized member nation of the <strong>United Nations of Developers</strong>, upholding its founding principles of unity, equality, and collective progress among all developer nations.</p>
+      <a class="btn ghost small" href="https://dev.to/united-nations" target="_blank" rel="noopener">View the Assembly ↗</a>
+    </div>
+  </section>
+
+  <section id="gazette" class="block">
+    <h3>The National Gazette</h3>
+    <div class="gazette">
+      <article><time>30 DEC 2026</time><p><strong>Communiqué No. 1.</strong> The Republic is proclaimed. The National Registry opens to all builders.</p></article>
+      <article><time>30 DEC 2026</time><p><strong>Communiqué No. 2.</strong> The Constitution's Seven Articles are ratified by the Founding Council.</p></article>
+      <article><time>30 DEC 2026</time><p><strong>Communiqué No. 3.</strong> Credentials presented to the United Nations of Developers; a seat is claimed in the Assembly.</p></article>
+    </div>
+  </section>
+</main>
+
+  <section id="symbols" class="block">
+    <h3>National Symbols</h3>
+    <p class="lede2">The Republic is guarded by the strength of the Tiger and the wisdom of the Elephant. Together, they represent the power to build and the patience to master.</p>
+    <div class="ministries">
+      <div class="ministry">
+        <span style="font-size: 42px;">🐯</span>
+        <p>National Animal<br><strong>The Bengal Tiger</strong><br><small>Strength & Sovereignty</small></p>
+      </div>
+      <div class="ministry">
+        <span style="font-size: 42px;">🐘</span>
+        <p>National Animal<br><strong>The Indian Elephant</strong><br><small>Wisdom & Foundation</small></p>
+      </div>
+      <div class="ministry">
+        <img src="emblem.png" class="emblem-img">
+        <p>National Emblem<br><strong>The Digital Crest</strong><br><small>Ex Code Civitas</small></p>
+      </div>
+    </div>
+  </section>
+<footer class="foot">
+  <div class="foot-inner">
+    <div>
+      <svg viewBox="0 0 64 72" class="crest small"><path d="M32 2l26 8v22c0 16-11 28-26 34C17 60 6 48 6 32V10z" fill="#0b1f3a" stroke="#c9a227" stroke-width="2.5"/><circle cx="32" cy="30" r="4" fill="#c9a227"/></svg>
+      <p class="foot-name">Republic of Technology</p>
+      <p class="foot-motto">Ex Code Civitas</p>
+    </div>
+    <p class="foot-legal">A creative, educational digital nation. The Republic of Technology is a community project and does not claim legal sovereignty under any state. © 2026 · Office of the President.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+:root{
+  --ink:#0b1f3a; --ink-deep:#071528; --paper:#f7f3e9;
+  --gold:#c9a227; --gold-deep:#a8861c; --teal:#2ec4b6;
+  --line:#d8cdb4; --muted:#5c6b7f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+h1,h2,h3,h4{font-family:'EB Garamond',Georgia,serif;font-weight:700;letter-spacing:.3px}
+a{color:inherit}
+
+.trustbar{background:var(--ink-deep);color:#cfe0f0;font-size:12.5px;padding:7px 18px;display:flex;align-items:center;gap:8px}
+.trust-seal{width:14px;height:14px;flex:none}
+.trustbar strong{color:var(--gold)}
+
+.mast{background:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:50}
+.mast-inner{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;flex-wrap:wrap}
+.wordmark{display:flex;align-items:center;gap:12px}
+.crest{width:46px;height:52px;flex:none}
+.crest.small{width:34px;height:38px}
+.wordmark h1{font-size:22px;line-height:1}
+.wordmark span{font-size:10.5px;letter-spacing:2.5px;color:var(--muted);text-transform:uppercase}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:13px;font-weight:600;text-decoration:none;padding:8px 12px;border-radius:3px;color:var(--ink)}
+.nav a:hover{background:var(--ink);color:var(--gold)}
+
+.hero{background:linear-gradient(180deg,var(--ink) 0%,var(--ink-deep) 100%);color:#fff;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center;padding:64px 24px}
+.kicker{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
+.hero h2{font-size:52px;line-height:1.05;margin-bottom:18px}
+.hero h2::after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin-top:18px}
+.lede{color:#c6d6e8;font-size:17px;max-width:520px;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:14px 26px;border-radius:3px;border:1px solid transparent;cursor:pointer}
+.btn.gold{background:var(--gold);color:var(--ink-deep)}
+.btn.gold:hover{background:var(--gold-deep)}
+.btn.ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.small{padding:10px 18px;font-size:11.5px}
+
+.hero-card{background:rgba(255,255,255,.05);border:1px solid rgba(201,162,39,.4);border-radius:4px;padding:22px;text-align:center}
+.flag{height:120px;border:2px solid var(--gold);display:grid;place-items:center;background:repeating-linear-gradient(90deg,#0b1f3a 0 60px,#0e2748 60px 120px)}
+.flag-star{color:var(--gold);font-size:54px;text-shadow:0 0 18px rgba(201,162,39,.6)}
+.motto{font-family:'EB Garamond',serif;color:var(--gold);letter-spacing:4px;margin-top:14px;font-size:18px}
+.motto-sub{font-size:11px;color:#9fb3c8}
+
+.stats{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.stat{padding:20px 12px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat-num{display:block;font-family:'EB Garamond',serif;font-size:24px;color:var(--ink)}
+.stat-lbl{font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+
+main{max-width:860px;margin:0 auto;padding:56px 20px}
+.prose h3,.block h3{font-size:32px;margin-bottom:16px;position:relative;padding-bottom:10px}
+.prose h3::after,.block h3::after{content:"";position:absolute;left:0;bottom:0;width:48px;height:3px;background:var(--gold)}
+.prose p{margin-bottom:14px;color:#243447;font-size:16px}
+.block{margin-top:64px}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);padding:18px;border-radius:3px}
+.card h4{font-size:17px;margin-bottom:6px}
+.card p{font-size:14px;color:var(--muted)}
+
+.president{display:flex;gap:18px;align-items:center;background:var(--ink);color:#fff;padding:22px;border-radius:4px;margin-bottom:24px}
+.pres-portrait{width:74px;height:74px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-size:30px;flex:none;border:2px solid #fff}
+.pres-role{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.pres-name{font-family:'EB Garamond',serif;font-size:26px}
+.pres-quote{font-style:italic;color:#c6d6e8;font-size:14px}
+.subhead{font-size:18px;margin-bottom:12px}
+.ministries{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ministry{background:#fff;border:1px solid var(--line);padding:16px;text-align:center;border-radius:3px;font-size:13px;font-weight:600}
+.ministry span{display:block;font-size:24px;margin-bottom:6px}
+
+.registry{background:#fff;border:1px solid var(--line);padding:26px;border-radius:4px;display:flex;flex-direction:column;gap:16px}
+.registry label{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+.registry input,.registry select{font-family:'Inter',sans-serif;font-size:16px;padding:13px;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink)}
+.registry input:focus,.registry select:focus{outline:2px solid var(--gold);border-color:transparent}
+.registry button{background:var(--ink);color:var(--gold);border:none;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px;padding:16px;border-radius:3px;cursor:pointer}
+.registry button:hover{background:var(--ink-deep)}
+#statusMessage{text-align:center;font-weight:600;font-size:14px;min-height:20px}
+.lede2{color:var(--muted);margin-bottom:20px;font-size:15px}
+
+.passport-wrap{text-align:center;margin-top:26px}
+#idCard{width:100%;max-width:420px;border-radius:8px;box-shadow:0 14px 40px rgba(11,31,58,.35);margin-bottom:16px}
+.fine{font-size:12.5px;color:var(--muted);margin-top:12px}
+
+.treaty{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);padding:24px;border-radius:3px}
+.treaty-tag{font-size:11px;letter-spacing:2px;color:var(--teal);font-weight:700;margin-bottom:10px}
+.treaty p{margin-bottom:16px;color:#243447}
+
+.gazette{border-left:2px solid var(--line)}
+.gazette article{padding:0 0 22px 22px;position:relative}
+.gazette article::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.gazette time{font-size:11px;letter-spacing:2px;color:var(--muted);font-weight:700}
+.gazette p{font-size:15px;color:#243447}
+
+.foot{background:var(--ink-deep);color:#c6d6e8;margin-top:64px;padding:36px 20px}
+.foot-inner{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.foot-name{font-family:'EB Garamond',serif;font-size:20px;color:#fff}
+.foot-motto{font-size:11px;letter-spacing:3px;color:var(--gold)}
+.foot-legal{font-size:12px;max-width:460px;color:#8aa0b8}
+
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;padding:44px 20px}
+  .hero h2{font-size:38px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat{border-bottom:1px solid var(--line)}
+  .cards,.ministries{grid-template-columns:1fr}
+  .ministries{grid-template-columns:repeat(2,1fr)}
+  .nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+}
+.emblem-img { width: 80px; height: auto; margin-bottom: 12px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2)); }
