@@ -81,7 +81,7 @@ main{max-width:860px;margin:0 auto;padding:56px 20px}
 .lede2{color:var(--muted);margin-bottom:20px;font-size:15px}
 
 .passport-wrap{text-align:center;margin-top:26px}
-#idCard{width:100%;max-width:420px;border-radius:8px;box-shadow:0 14px 40px rgba(11,31,58,.35);margin-bottom:16px}
+.passport-wrap canvas{width:100%;max-width:420px;border-radius:8px;box-shadow:0 14px 40px rgba(11,31,58,.35);margin-bottom:16px;display:block;margin-left:auto;margin-right:auto;}
 .fine{font-size:12.5px;color:var(--muted);margin-top:12px}
 
 .treaty{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);padding:24px;border-radius:3px}
@@ -109,4 +109,37 @@ main{max-width:860px;margin:0 auto;padding:56px 20px}
   .ministries{grid-template-columns:repeat(2,1fr)}
   .nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
 }
-.emblem-img { width: 80px; height: auto; margin-bottom: 12px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2)); }
+
+/* Fix National Symbols sizing */
+#symbols .ministry {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  text-align: center;
+}
+#symbols .ministry span {
+  font-size: 65px !important;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+#symbols .emblem-img {
+  width: 85px !important;
+  height: auto !important;
+  margin-bottom: 12px;
+}
+#symbols .ministry small {
+  color: #8aa0b8;
+  font-size: 11px;
+  display: block;
+  margin-top: 4px;
+}
+
+/* National symbols layout lock */
+#symbols .ministries { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+#symbols .ministry { display:flex; flex-direction:column; align-items:center; justify-content:flex-start; padding:20px 12px; text-align:center; }
+#symbols .ministry span { font-size:54px !important; line-height:1; margin-bottom:12px; }
+@media (max-width:760px) {
+  #symbols .ministries { grid-template-columns: 1fr !important; }
+}

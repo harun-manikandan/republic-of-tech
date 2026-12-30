@@ -8,6 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/eruda"></script>
 </head>
 <body>
 
@@ -29,10 +30,9 @@
       <a href="#nation">The Nation</a>
       <a href="#constitution">Constitution</a>
       <a href="#government">Government</a>
-      <a href="#citizenship">Citizenship</a>
       <a href="#parliament">Parliament</a>
+      <a href="#citizenship">Citizenship</a>
       <a href="#diplomacy">Diplomacy</a>
-      <a href="#gazette">Gazette</a>
     </nav>
   </div>
 </header>
@@ -59,8 +59,8 @@
 <section class="stats">
   <div class="stat"><span class="stat-num" id="citizenCount">—</span><span class="stat-lbl">Citizens Registered</span></div>
   <div class="stat"><span class="stat-num">2026</span><span class="stat-lbl">Year of Founding</span></div>
-  <div class="stat"><span class="stat-num">Nova Geneva</span><span class="stat-lbl">Seat of the Republic</span></div>
-  <div class="stat"><span class="stat-num">Credit (CR)</span><span class="stat-lbl">National Currency</span></div>
+  <div class="stat"><span class="stat-num">Digital Realm</span><span class="stat-lbl">Sovereign Territory</span></div>
+  <div class="stat"><span class="stat-num">Yantrika (Ɏ)</span><span class="stat-lbl">National Currency</span></div>
   <div class="stat"><span class="stat-num">UN‑of‑Devs</span><span class="stat-lbl">Diplomatic Member</span></div>
 </section>
 
@@ -105,30 +105,6 @@
     </div>
   </section>
 
-  <section id="citizenship" class="block">
-    <h3>Citizenship Registry</h3>
-    <p class="lede2">By the authority vested in the Office of the President, applicants who affirm the Seven Articles shall be entered into the National Registry and issued a Digital Passport.</p>
-    <form id="claimForm" class="registry">
-      <label>Full name or alias<input type="text" id="fullName" required></label>
-      <label>Discord handle<input type="text" id="discordUser" required></label>
-      <label>Ministry / specialty
-        <select id="specialty" required>
-          <option value="" disabled selected>Declare your service</option>
-          <option>Frontend Dev</option><option>Backend Dev</option><option>AI / ML</option>
-          <option>Game Dev</option><option>UI/UX Design</option><option>Open Source</option>
-        </select>
-      </label>
-      <button type="submit">Seal the Passport</button>
-      <p id="statusMessage"></p>
-    </form>
-    <div id="id-display" class="passport-wrap" style="display:none;">
-      <canvas id="idCard" width="400" height="250"></canvas>
-      <a id="downloadBtn" class="btn gold small" download="ROT-Passport.png">Download Passport</a>
-      <p class="fine">Present this document in the Discord <strong>#citizenship-office</strong> to receive your Citizen role.</p>
-    </div>
-  </section>
-
-  
   <section id="parliament" class="block">
     <h3>The Parliament & General Assembly</h3>
     <p class="lede2">The legislative heart of the Republic. The Parliament drafts the laws of code, while the General Assembly gives every citizen a voice.</p>
@@ -142,8 +118,56 @@
         <p>The sovereign body of all registered citizens. Every developer holds a seat. Proposals, treaties, and diplomatic relations are debated and voted on here.</p>
       </article>
     </div>
-    <div style="text-align:center; margin-top:24px;">
-      <a class="btn gold" href="#citizenship">Take Your Seat in the Assembly</a>
+  </section>
+
+  <section id="symbols" class="block">
+    <h3>National Symbols</h3>
+    <p class="lede2">The Republic is guarded by the strength of the Tiger and the wisdom of the Elephant. Together, they represent the power to build and the patience to master.</p>
+    <div class="ministries">
+      <div class="ministry">
+        <span style="font-size: 42px;">🐯</span>
+        <p>National Animal<br><strong>The Bengal Tiger</strong><br><small>Strength & Sovereignty</small></p>
+      </div>
+      <div class="ministry">
+        <span style="font-size: 42px;">🐘</span>
+        <p>National Animal<br><strong>The Indian Elephant</strong><br><small>Wisdom & Foundation</small></p>
+      </div>
+      <div class="ministry">
+        <img src="emblem.png" style="width:80px;height:auto;display:block;margin:0 auto 12px;">
+        <p>National Emblem<br><strong>The Digital Crest</strong><br><small>Ex Code Civitas</small></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="citizenship" class="block">
+    <h3>Citizenship Registry</h3>
+    <p class="lede2">By the authority vested in the Office of the President, applicants who affirm the Seven Articles shall be entered into the National Registry and issued official state documents.</p>
+    <form id="claimForm" class="registry">
+      <label>Full name or alias<input type="text" id="fullName" required></label>
+      <label>Discord handle<input type="text" id="discordUser" required></label>
+      <label>Ministry / specialty
+        <select id="specialty" required>
+          <option value="" disabled selected>Declare your service</option>
+          <option>Frontend Dev</option><option>Backend Dev</option><option>AI / ML</option>
+          <option>Game Dev</option><option>UI/UX Design</option><option>Open Source</option>
+        </select>
+      </label>
+      <button type="submit">Seal the Documents</button>
+      <p id="statusMessage"></p>
+    </form>
+    
+    <div id="id-display" style="display:none; text-align:center; margin-top:30px;">
+      <h4 style="color:#5c6b7f; font-size:12px; letter-spacing:2px; text-align:left;">NATIONAL IDENTITY CARD (e-AADHAAR)</h4>
+      <canvas id="aadhaarCard" width="350" height="220" style="max-width:100%; border-radius:8px; box-shadow:0 4px 10px rgba(0,0,0,0.1); margin-bottom:10px;"></canvas>
+      <br>
+      <a id="downloadAadhaar" class="btn gold small" download="ROT_Aadhaar.png">Download Aadhaar</a>
+      
+      <h4 style="color:#5c6b7f; font-size:12px; letter-spacing:2px; text-align:left; margin-top:40px;">BIOMETRIC PASSPORT</h4>
+      <canvas id="passportCard" width="400" height="280" style="max-width:100%; border-radius:8px; box-shadow:0 4px 10px rgba(0,0,0,0.3); margin-bottom:10px;"></canvas>
+      <br>
+      <a id="downloadPassport" class="btn gold small" download="ROT_Passport.png">Download Passport</a>
+      
+      <p class="fine">Present these documents in the Discord <strong>#citizenship-office</strong> to receive your Citizen role.</p>
     </div>
   </section>
 
@@ -166,28 +190,10 @@
   </section>
 </main>
 
-  <section id="symbols" class="block">
-    <h3>National Symbols</h3>
-    <p class="lede2">The Republic is guarded by the strength of the Tiger and the wisdom of the Elephant. Together, they represent the power to build and the patience to master.</p>
-    <div class="ministries">
-      <div class="ministry">
-        <span style="font-size: 42px;">🐯</span>
-        <p>National Animal<br><strong>The Bengal Tiger</strong><br><small>Strength & Sovereignty</small></p>
-      </div>
-      <div class="ministry">
-        <span style="font-size: 42px;">🐘</span>
-        <p>National Animal<br><strong>The Indian Elephant</strong><br><small>Wisdom & Foundation</small></p>
-      </div>
-      <div class="ministry">
-        <img src="emblem.png" class="emblem-img">
-        <p>National Emblem<br><strong>The Digital Crest</strong><br><small>Ex Code Civitas</small></p>
-      </div>
-    </div>
-  </section>
 <footer class="foot">
   <div class="foot-inner">
     <div>
-      <svg viewBox="0 0 64 72" class="crest small"><path d="M32 2l26 8v22c0 16-11 28-26 34C17 60 6 48 6 32V10z" fill="#0b1f3a" stroke="#c9a227" stroke-width="2.5"/><circle cx="32" cy="30" r="4" fill="#c9a227"/></svg>
+      <img src="emblem.png" class="crest small">
       <p class="foot-name">Republic of Technology</p>
       <p class="foot-motto">Ex Code Civitas</p>
     </div>
@@ -195,6 +201,142 @@
   </div>
 </footer>
 
-<script src="app.js"></script>
+<script>eruda.init();</script>
+<script>
+(function() {
+    var supabase = window.supabase.createClient(
+        'https://qjpvwteoqbhixdmrjpwa.supabase.co',
+        'sb_publishable_rP88M-U0n_uQnsNjEZ1B9Q_uILNyjae'
+    );
+
+    // Live citizen count
+    supabase.from('citizens').select('id',{count:'exact',head:true}).then(function(res){
+        var el = document.getElementById('citizenCount');
+        if(el) el.textContent = res.error ? '1' : (res.count + 1);
+    });
+
+    var form = document.getElementById('claimForm');
+    var msg = document.getElementById('statusMessage');
+    var submitBtn = form.querySelector('button');
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault(); 
+        
+        submitBtn.textContent = 'Processing...';
+        submitBtn.disabled = true;
+        msg.textContent = 'Sealing documents...';
+        msg.style.color = '#2ec4b6';
+
+        var fullName = document.getElementById('fullName').value.trim();
+        var discordUser = document.getElementById('discordUser').value.trim();
+        var specialty = document.getElementById('specialty').value;
+
+        var aadhaarId = Math.floor(100000000000 + Math.random()*900000000000).toString();
+        var passportNo = 'T' + Math.floor(1000000 + Math.random()*9000000);
+        var joinDate = new Date().toLocaleDateString('en-GB');
+        var dob = '01/01/1995';
+
+        try {
+            await supabase.from('citizens').insert([{
+                full_name: fullName, discord_user: discordUser,
+                specialty, citizen_id: aadhaarId, join_date: joinDate
+            }]);
+        } catch (err) { console.error('DB Error:', err); }
+
+        drawAadhaar(fullName, specialty, aadhaarId, joinDate, dob);
+        drawPassport(fullName, passportNo, joinDate, dob);
+        
+        document.getElementById('id-display').style.display = 'block';
+        msg.textContent = 'Citizenship granted! Documents ready.';
+        msg.style.color = '#a8861c';
+        submitBtn.textContent = 'Seal the Documents';
+        submitBtn.disabled = false;
+        document.getElementById('id-display').scrollIntoView({behavior: 'smooth'});
+    });
+
+    function getInitials(name) {
+        return name.split(' ').map(function(n){ return n[0]; }).join('').substring(0,2).toUpperCase();
+    }
+
+    function drawAadhaar(name, ministry, id, date, dob) {
+        var c = document.getElementById('aadhaarCard');
+        var x = c.getContext('2d');
+        var W = c.width, H = c.height;
+
+        x.fillStyle = '#ffffff'; x.fillRect(0, 0, W, H);
+        x.fillStyle = '#005b9f'; x.fillRect(0, 0, W, 50);
+        x.fillStyle = '#ffffff'; x.font = 'bold 16px Arial'; x.fillText('REPUBLIC OF TECHNOLOGY', 15, 22);
+        x.font = '11px Arial'; x.fillText('Unique Citizen Identity Card', 15, 40);
+
+        x.fillStyle = '#f0f4f8'; x.fillRect(15, 65, 90, 115);
+        x.strokeStyle = '#005b9f'; x.lineWidth = 2; x.strokeRect(15, 65, 90, 115);
+        x.fillStyle = '#005b9f'; x.font = 'bold 32px Georgia'; x.textAlign = 'center';
+        x.fillText(getInitials(name), 60, 135); x.textAlign = 'left';
+
+        x.fillStyle = '#333333';
+        x.font = 'bold 10px Arial'; x.fillStyle = '#666666'; x.fillText('Name', 120, 85);
+        x.font = 'bold 14px Arial'; x.fillStyle = '#111111'; x.fillText(name, 120, 101);
+        
+        x.font = 'bold 10px Arial'; x.fillStyle = '#666666'; x.fillText('Citizen ID', 120, 125);
+        x.font = 'bold 14px Arial'; x.fillStyle = '#111111'; x.fillText(id, 120, 141);
+        
+        x.font = 'bold 10px Arial'; x.fillStyle = '#666666'; x.fillText('Ministry', 120, 165);
+        x.font = 'bold 14px Arial'; x.fillStyle = '#111111'; x.fillText(ministry, 120, 181);
+
+        x.fillStyle = '#000000';
+        for(var i=0; i<25; i++) { for(var j=0; j<25; j++) { 
+            if(Math.random() > 0.4) x.fillRect(290 + (i*4), 70 + (j*4), 4, 4); 
+        }}
+
+        x.fillStyle = '#FF9933'; x.fillRect(0, H-15, W/3, 15);
+        x.fillStyle = '#FFFFFF'; x.fillRect(W/3, H-15, W/3, 15);
+        x.fillStyle = '#138808'; x.fillRect(2*W/3, H-15, W/3, 15);
+
+        document.getElementById('downloadAadhaar').href = c.toDataURL('image/png');
+    }
+
+    function drawPassport(name, id, date, dob) {
+        var c = document.getElementById('passportCard');
+        var x = c.getContext('2d');
+        var W = c.width, H = c.height;
+
+        var g = x.createLinearGradient(0,0,W,H);
+        g.addColorStop(0,'#0b1f3a'); g.addColorStop(1,'#051020');
+        x.fillStyle=g; x.fillRect(0,0,W,H);
+
+        x.strokeStyle='#c9a227'; x.lineWidth=3; x.strokeRect(6,6,W-12,H-12);
+        x.fillStyle='#c9a227'; x.font='bold 18px Georgia'; x.fillText('REPUBLIC OF TECHNOLOGY', 20, 35);
+        x.font='11px Arial'; x.fillText('P A S S P O R T', 20, 55);
+
+        x.fillStyle='#c9a227'; x.beginPath(); x.arc(340, 40, 25, 0, Math.PI*2); x.fill();
+        x.fillStyle='#051020'; x.font='bold 16px Georgia'; x.fillText('★', 333, 46);
+
+        x.fillStyle = '#ffffff'; x.fillRect(20, 70, 100, 130);
+        x.strokeStyle = '#c9a227'; x.lineWidth = 2; x.strokeRect(20, 70, 100, 130);
+        x.fillStyle = '#0b1f3a'; x.font = 'bold 36px Georgia'; x.textAlign = 'center';
+        x.fillText(getInitials(name), 70, 145); x.textAlign = 'left';
+
+        x.fillStyle = '#ffffff'; x.font = '10px Arial';
+        var drawField = function(label, value, y) {
+            x.fillStyle = '#9fb3c8'; x.fillText(label, 135, y);
+            x.fillStyle = '#ffffff'; x.font = 'bold 14px Georgia'; x.fillText(value, 135, y+16);
+            x.font = '10px Arial';
+        };
+
+        drawField('Type', 'P', 80); drawField('Code', 'ROT', 125); drawField('Passport No.', id, 170);
+        drawField('Name', name.toUpperCase(), 80); 
+        drawField('Nationality', 'TECHNOLOGIAN', 125); 
+        drawField('Date of Issue', date, 170);
+
+        x.fillStyle='#ffffff'; x.fillRect(15, 235, W-30, 35);
+        x.fillStyle='#000000'; x.font='bold 12px monospace';
+        var mrz1 = ('P<ROT'+name.toUpperCase().replace(/[^A-Z]/g,'<')+'<<<<<<<<<<<<<<<<<<<<<<<<<<').padEnd(44,'<').slice(0,44);
+        var mrz2 = (id+'0ROT2612308M3612305<<<<<<<<<<<<<<04').padEnd(44,'<').slice(0,44);
+        x.fillText(mrz1, 20, 252); x.fillText(mrz2, 20, 266);
+
+        document.getElementById('downloadPassport').href = c.toDataURL('image/png');
+    }
+})();
+</script>
 </body>
 </html>
